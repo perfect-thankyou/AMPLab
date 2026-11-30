@@ -1213,6 +1213,64 @@
      1. THIS MONTH'S VLOG (prominently first)
      ═══════════════════════════════════════════════ -->
 <section class="content-section" style="padding-bottom: 0;">
+<section class="video-section" id="dec-2026-video">
+<div aria-label="Video tags" class="video-tags">
+<span class="tag">Heart Health &amp; News</span>
+<span class="tag">Seasonal/Timely Topics</span>
+</div>
+<h2>Monthly Vlog</h2>
+<h3 class="video-title">December 2026</h3>
+<div class="video-wrapper">
+<video controls="" preload="metadata" src="Images/H2H Dec 2026 Vlog.mp4">
+    Sorry, your current browser doesn't support embedded videos.
+</video>
+</div>
+</section><!-- end #dec-2026-video -->
+</section><!-- end .content-section wrapper for current vlog -->
+
+<!-- ═══════════════════════════════════════════════
+     2. FEEDBACK BOX — immediately after the vlog
+     ═══════════════════════════════════════════════ -->
+<section class="feedback-section" id="feedback">
+<h2>Share Your Feedback with H2H</h2>
+<p class="feedback-intro">
+    We'd love to hear your reflections and ideas. Your feedback helps us create future videos and resources that are helpful for H2H families.
+</p>
+<div style="text-align: center; margin-top: 1.5rem;">
+    <a
+        class="feedback-submit"
+        href="https://researchredcap.luriechildrens.org/surveys/?s=PF4KXE4TAMCH43MM"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        Open Feedback Survey
+    </a>
+    <p class="feedback-note" style="margin-top: 0.75rem;"></p>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     3. RESOURCES BY AGE & STAGE
+     ═══════════════════════════════════════════════ -->
+<div class="content-section" style="padding-top: 0;">
+<div class="resources-alert">
+<h3>🌟 Want Family Resources by Age &amp; Stage?</h3>
+<p>The AMP Lab Resources section has trusted health tips, community programs, and more - all organized by life stage.</p>
+<p><a href="https://sites.northwestern.edu/amplab#resources">Go there now →</a></p>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     4. PREVIOUS VLOGS — with show/hide pagination
+     ═══════════════════════════════════════════════ -->
+<section class="content-section" style="padding-top: 0;">
+<h2 style="margin-bottom: 0.5rem;">Previous Vlogs</h2>
+<p style="text-align:center; color: var(--medium-gray); margin-bottom: 2rem;">Catch up on earlier updates from the H2H team</p>
+
+<!-- Vlog batch 1 — always visible (3 most recent previous vlogs) -->
+<div class="vlog-batch" id="vlog-batch-1">
+
+<div style="height: 2rem;"></div>
 <section class="video-section" id="nov-2026-video">
 <div aria-label="Video tags" class="video-tags">
 <span class="tag">Heart Health &amp; News</span>
@@ -1377,49 +1435,6 @@
 </div>
 
 </section><!-- end #nov-2026-video -->
-</section><!-- end .content-section wrapper for current vlog -->
-
-<!-- ═══════════════════════════════════════════════
-     2. FEEDBACK BOX — immediately after the vlog
-     ═══════════════════════════════════════════════ -->
-<section class="feedback-section" id="feedback">
-<h2>Share Your Feedback with H2H</h2>
-<p class="feedback-intro">
-    We'd love to hear your reflections and ideas. Your feedback helps us create future videos and resources that are helpful for H2H families.
-</p>
-<div style="text-align: center; margin-top: 1.5rem;">
-    <a
-        class="feedback-submit"
-        href="https://researchredcap.luriechildrens.org/surveys/?s=PF4KXE4TAMCH43MM"
-        target="_blank"
-        rel="noopener noreferrer"
-    >
-        Open Feedback Survey
-    </a>
-    <p class="feedback-note" style="margin-top: 0.75rem;"></p>
-</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════
-     3. RESOURCES BY AGE & STAGE
-     ═══════════════════════════════════════════════ -->
-<div class="content-section" style="padding-top: 0;">
-<div class="resources-alert">
-<h3>🌟 Want Family Resources by Age &amp; Stage?</h3>
-<p>The AMP Lab Resources section has trusted health tips, community programs, and more - all organized by life stage.</p>
-<p><a href="https://sites.northwestern.edu/amplab#resources">Go there now →</a></p>
-</div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     4. PREVIOUS VLOGS — with show/hide pagination
-     ═══════════════════════════════════════════════ -->
-<section class="content-section" style="padding-top: 0;">
-<h2 style="margin-bottom: 0.5rem;">Previous Vlogs</h2>
-<p style="text-align:center; color: var(--medium-gray); margin-bottom: 2rem;">Catch up on earlier updates from the H2H team</p>
-
-<!-- Vlog batch 1 — always visible (3 most recent previous vlogs) -->
-<div class="vlog-batch" id="vlog-batch-1">
 
 <div style="height: 2rem;"></div>
 <section class="video-section" id="oct-2026-video">
@@ -2035,6 +2050,62 @@
 
 </section><!-- end #sep-2026-video -->
 
+
+
+
+
+
+
+
+
+
+
+</div><!-- end #vlog-batch-1 -->
+
+<!-- "Show older updates" button -->
+<div style="text-align: center; margin: 2rem 0;" id="show-older-btn-wrap">
+  <button
+    id="show-older-btn"
+    type="button"
+    style="
+      padding: 0.7rem 2rem;
+      border: 2px solid var(--trust-blue);
+      border-radius: 999px;
+      background: white;
+      color: var(--trust-blue);
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    "
+  >
+    Show older updates ▼
+  </button>
+</div>
+<script>
+  (function () {
+    var btn  = document.getElementById('show-older-btn');
+    var wrap = document.getElementById('show-older-btn-wrap');
+
+    if (btn) {
+      btn.addEventListener('mouseover', function () { this.style.background = '#e0e7ff'; });
+      btn.addEventListener('mouseout',  function () { this.style.background = 'white'; });
+      btn.addEventListener('click', function () {
+        // Look up batch-2 at click time so the DOM is guaranteed to exist
+        var batch = document.getElementById('vlog-batch-2');
+        if (batch) {
+          batch.style.display = 'block';
+          batch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        if (wrap) wrap.style.display = 'none';
+      });
+    }
+  })();
+</script>
+
+<!-- Vlog batch 2 — hidden until "Show older" is clicked -->
+<div class="vlog-batch" id="vlog-batch-2" style="display:none;">
+
 <div style="height: 2rem;"></div>
 <section class="video-section" id="aug-2026-video">
 <div aria-label="Video tags" class="video-tags">
@@ -2203,60 +2274,6 @@
   </div>
 </section>
 </section><!-- end #aug-2026-video -->
-
-
-
-
-
-
-
-
-
-</div><!-- end #vlog-batch-1 -->
-
-<!-- "Show older updates" button -->
-<div style="text-align: center; margin: 2rem 0;" id="show-older-btn-wrap">
-  <button
-    id="show-older-btn"
-    type="button"
-    style="
-      padding: 0.7rem 2rem;
-      border: 2px solid var(--trust-blue);
-      border-radius: 999px;
-      background: white;
-      color: var(--trust-blue);
-      font-weight: 600;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: background 0.2s ease, color 0.2s ease;
-    "
-  >
-    Show older updates ▼
-  </button>
-</div>
-<script>
-  (function () {
-    var btn  = document.getElementById('show-older-btn');
-    var wrap = document.getElementById('show-older-btn-wrap');
-
-    if (btn) {
-      btn.addEventListener('mouseover', function () { this.style.background = '#e0e7ff'; });
-      btn.addEventListener('mouseout',  function () { this.style.background = 'white'; });
-      btn.addEventListener('click', function () {
-        // Look up batch-2 at click time so the DOM is guaranteed to exist
-        var batch = document.getElementById('vlog-batch-2');
-        if (batch) {
-          batch.style.display = 'block';
-          batch.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-        if (wrap) wrap.style.display = 'none';
-      });
-    }
-  })();
-</script>
-
-<!-- Vlog batch 2 — hidden until "Show older" is clicked -->
-<div class="vlog-batch" id="vlog-batch-2" style="display:none;">
 
 <div style="height: 2rem;"></div>
 <section class="video-section" id="jul-2026-video">
